@@ -1,0 +1,2 @@
+obj-m+=<my driver name>.o
+dtbo-y+=<my device name>.dtbo
